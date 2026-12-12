@@ -1,0 +1,6 @@
+{
+  "name": "درع السماء 3D — محاكي القبة الحديدية",
+  "description": "محاكي دفاع جوي ثلاثي الأبعاد بفيزياء حقيقية لمسارات الصواريخ البالستية واعتراضات القبة الحديدية على خريطة ساحلية شاسعة.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

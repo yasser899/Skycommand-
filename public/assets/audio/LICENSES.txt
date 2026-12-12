@@ -1,0 +1,18 @@
+Audio Asset Attribution & Licenses
+==================================
+
+1. Explosion, Water Splash, Debris & Rocket Launcher / Ignition Recordings
+   Source: Sound Effects Library (USC / Internet Archive):
+   - SSE_Library_EXPLOSIONS (https://archive.org/details/SSE_Library_EXPLOSIONS)
+     Includes: Depth charge with water sounds, Underwater explosions, Explosion with falling debris, Large explosion with debris
+   - SSE_Library_GUNS (https://archive.org/details/SSE_Library_GUNS)
+     Includes: Bazooka shot & shooting propellant ignition transients
+   - SSE_Library_FIREWORKS (https://archive.org/details/SSE_Library_FIREWORKS)
+   - SSE_Library_SWOOSHES (https://archive.org/details/SSE_Library_SWOOSHES)
+   License: Creative Commons Zero 1.0 Universal (CC0 1.0 Public Domain Dedication)
+   URL: https://creativecommons.org/publicdomain/zero/1.0/
+
+2. Heavy Rocket Launch Propulsion Recordings
+   Source: NASA Kennedy Space Center - Artemis II Live Launch Coverage (Pad Camera Site 4, KSC-20260401-AU-LMM01-0001)
+   URL: https://commons.wikimedia.org/wiki/File:Artemis_II_Live_Launch_Coverage_-_Pad_Camera_Site_4_(KSC-20260401-AU-LMM01-0001-Artemis_II_Live_Launch_Coverage_Pad_Camera_Site_4).wav
+   License: Public Domain (United States Government Work / NASA)
